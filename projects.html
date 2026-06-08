@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Description" content="view in the innovative web development projects created by Bharath,built with clean code.">
+    <title>Projects | My Accessiblility Portfolio</title>
+    <style>
+    /* Touch Target Size and Spacing Fix */
+    nav ul {
+        list-style-none;
+        padding: 0;
+        margin: 20px 0;
+    }
+    nav ul li {
+        display: inline-block; /* Margin sariya work aagathuku inline-block podrom */
+        margin-right: 25px; /* Links-ku naduvula nalla gap varum */
+    }
+    nav ul li a {
+        display: inline-block;
+        padding: 12px 20px; /* Target size-ah perusaakuthu, thoda easy-ah irukum */
+        text-decoration: none;
+        font-weight: bold;
+        min-width: 44px; /* WCAG Mobile standard target size */
+        min-height: 44px; /* WCAG Mobile standard target size */
+    }
+</style>
+
+</head>
+<body>
+
+    <a href="#main-content" style="position: absolute; left: -10000px; top: auto; width: 1px;height: 1px; overflow: hidden;">Skip to main content</a>
+    
+    <header role="banner">
+        <p>Bharath Portfolio</p>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section aria-labelledby="projects-heading">
+            <h2 id="projects-heading">My Projects</h2>
+            <p>Here are some of the web application I have built recently.</p>
+
+            <article class="project-card" aria-labelledby="proj1-title">
+                <h3 id="proj1-title">E-commerce Accessiblility Audit</h3>
+            <p>Analyzed and updated on online shopping website to achive a 100/100 Lighthouse Accessiblility score.</p>
+            <a href="#" aria-label="Read more about E-commerce Accessiblility Audit project">View project Details</a>
+            </article>
+
+            <article class="project-card" aria-labelledby="proj2-title">
+                <h3 id="proj2-title"> Semantic Dashboard</h3>
+                <p>A data visualization dashboard built purely using accessible HTML tables and responsive grid layout.</p>
+                <a href="#" aria-label="Read more about Semantic Dashboard project"> View project Detials</a>
+            </article>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <p>&copy; 2026 Bharath.All rights reserved.</p>
+    </footer>
+</body>
+</html>

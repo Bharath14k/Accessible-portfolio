@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with John Doe for accessible web design and frontend development roles.">
+    <title>Contact Me | My Accessible Portfolio</title>
+    <style>
+    /* Touch Target Size and Spacing Fix */
+    nav ul {
+        list-style-none;
+        padding: 0;
+        margin: 20px 0;
+    }
+    nav ul li {
+        display: inline-block; /* Margin sariya work aagathuku inline-block podrom */
+        margin-right: 25px; /* Links-ku naduvula nalla gap varum */
+    }
+    nav ul li a {
+        display: inline-block;
+        padding: 12px 20px; /* Target size-ah perusaakuthu, thoda easy-ah irukum */
+        text-decoration: none;
+        font-weight: bold;
+        min-width: 44px; /* WCAG Mobile standard target size */
+        min-height: 44px; /* WCAG Mobile standard target size */
+    }
+</style>
+
+</head>
+<body>
+
+    <a href="#main-content" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">Skip to main content</a>
+
+    <header role="banner">
+        <p>Bharath Portfolio</p>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+            <p>Please fill out the form below to reach out to me. All fields are required.</p>
+
+<form action="#" method="POST" style="max-width: 500px; margin-top: 20px;">
+    
+    <div style="margin-bottom: 20px;">
+        <label for="user-name" style="display: block; font-weight: bold; margin-bottom: 5px;">Full Name:</label>
+        <input type="text" id="user-name" name="name" required aria-required="true" style="width: 100%; padding: 8px; box-sizing: border-box;">
+    </div>
+
+    <div style="margin-bottom: 20px;">
+        <label for="user-email" style="display: block; font-weight: bold; margin-bottom: 5px;">Email Address:</label>
+        <input type="email" id="user-email" name="email" required aria-required="true" style="width: 100%; padding: 8px; box-sizing: border-box;">
+    </div>
+
+    <div style="margin-bottom: 20px;">
+        <label for="user-message" style="display: block; font-weight: bold; margin-bottom: 5px;">Your Message:</label>
+        <textarea id="user-message" name="message" rows="5" required aria-required="true" style="width: 100%; padding: 8px; box-sizing: border-box;"></textarea>
+    </div>
+<button type="submit" style="padding: 10px 20px; font-weight: bold; cursor: pointer; background-color: #1a252f; color: #ffffff; border: none; border-radius: 4px;" aria-label="Submit the contact form">Send Message</button>
+</form>
+
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Bharath. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

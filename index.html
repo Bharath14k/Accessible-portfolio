@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Description" content="professional portfolio of a web developer showcasing semantic HTML5 and accessible web design projects.">
+    <title>Home | My Accessible portfolio</title>
+    <style>
+    /* Touch Target Size and Spacing Fix */
+    nav ul {
+        list-style-none;
+        padding: 0;
+        margin: 20px 0;
+    }
+    nav ul li {
+        display: inline-block; /* Margin sariya work aagathuku inline-block podrom */
+        margin-right: 25px; /* Links-ku naduvula nalla gap varum */
+    }
+    nav ul li a {
+        display: inline-block;
+        padding: 12px 20px; /* Target size-ah perusaakuthu, thoda easy-ah irukum */
+        text-decoration: none;
+        font-weight: bold;
+        min-width: 44px; /* WCAG Mobile standard target size */
+        min-height: 44px; /* WCAG Mobile standard target size */
+    }
+</style>
+
+</head>
+<body>
+    
+    <a href="#main-content" style="position: absolute; left: -10000px; top: auto; width: 1px;height: 1px; overflow: hidden;">Skip to main content</a>
+     <header role="banner">
+        <h1>Bharath</h1>
+        <p>Frontend web developer & Accessiblility Specialist</p>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+     </header>
+
+     <main id="main-content">
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me </h2>
+            <p>welcome to my portfolio! I build website that are not only beautiful but also fully accessible to everyone,adhering strictly to semantic HTML5 standards and WCAG guidelines.</p>
+        </section>
+
+        <section id="Skills" aria-labelledby="Skills-heading">
+            <h2 id="Skills-heading">Core skills</h2>
+            <ul>
+                <li>Semantic HTML5 & Aria Attributes</li>
+                <li>Accessible CSS3 & Responsive Design</li>
+                <li>JavaScript (ES6+)</li>
+            </ul>
+        </section>
+
+     </main>
+
+     <footer role="contentinfo">
+        <p>&copy; 2026 Bharath.All rights reserved.Built with Accessiblility in mind.</p>
+     </footer>
+</body>
+</html>
